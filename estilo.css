@@ -1,0 +1,44 @@
+:root {
+  --fundo: #f6f8fb; --cartao: #ffffff; --texto: #1d2733; --suave: #5b6878; --linha: #dfe5ec;
+  --azul: #1a4f9c; --azul-claro: #3b8beb; --destaque: #eaf2fd;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #12161c; --cartao: #1b2129; --texto: #e4e9ef; --suave: #9aa6b4; --linha: #2c3540;
+    --azul: #7db3f5; --azul-claro: #3b8beb; --destaque: #1e2b3d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fundo); color: var(--texto);
+  font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+header {
+  background: linear-gradient(135deg, var(--azul-claro), #1a4f9c); color: #fff; padding: 28px 20px;
+}
+header .conteudo { display: flex; align-items: center; gap: 16px; }
+header img { width: 64px; height: 64px; padding: 6px; background: #fff; border-radius: 14px; flex: none; }
+header h1 { margin: 0; font-size: 1.7rem; line-height: 1.2; }
+header p { margin: 2px 0 0; opacity: .9; }
+.conteudo { max-width: 820px; margin: 0 auto; }
+main { padding: 24px 20px 40px; }
+.cartao {
+  background: var(--cartao); border: 1px solid var(--linha); border-radius: 10px; padding: 8px 28px 20px;
+}
+h2 { color: var(--azul); font-size: 1.25rem; margin: 28px 0 8px; }
+.meta { color: var(--suave); font-size: .95rem; margin: 16px 0 0; }
+.resumo { background: var(--destaque); border-radius: 8px; padding: 12px 20px 12px 36px; margin: 16px 0; }
+.resumo li { margin: 4px 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 8px 0; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+th { color: var(--suave); font-weight: 600; }
+a { color: var(--azul); }
+.botao {
+  display: inline-block; background: var(--azul-claro); color: #fff; text-decoration: none;
+  padding: 10px 18px; border-radius: 6px; font-weight: 600; margin: 4px 8px 4px 0;
+}
+footer { color: var(--suave); font-size: .9rem; text-align: center; padding: 0 20px 32px; }
+@media (max-width: 560px) {
+  .cartao { padding: 4px 16px 16px; }
+  th, td { padding: 6px 4px; }
+}
